@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio — Lithicia — BTS SIO SISR</title>
+  <meta name="description" content="Portfolio technique BTS SIO option SISR — projets, compétences systèmes & réseaux, stage, veille technologique.">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> <!-- Ajouter un favicon réel -->
+  <style>
+    /* Reset minimal */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e9f2fb;background:linear-gradient(180deg,#071022 0%, #0f1724 100%);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+
+    :root{
+      --maxw:1100px; --radius:12px; --muted: #9fb0c6; --accent:#06b6d4; --card:#0b1220; --glass:rgba(255,255,255,0.03);
+    }
+
+    .container{max-width:var(--maxw);margin:28px auto;padding:18px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;color:#012}
+    nav{display:flex;gap:8px;align-items:center}
+    nav a{padding:8px 12px;border-radius:10px;font-size:14px;color:var(--muted);text-decoration:none}
+    nav a.cta{background:var(--glass);color:#fff}
+
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:center;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .hero h1{margin:0;font-size:22px}
+    .lead{color:var(--muted);margin-top:8px}
+    .actions{display:flex;gap:8px;margin-top:14px}
+    .btn{padding:10px 12px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+    .btn-primary{background:var(--accent);color:#042}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* right column */
+    .profile{display:flex;flex-direction:column;gap:12px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:16px;background:#071126;display:flex;align-items:center;justify-content:center;font-size:40px}
+    .meta{color:var(--muted);text-align:center}
+
+    /* main grid */
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:18px}
+
+    h2{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:13px}
+
+    /* Projects list */
+    .projects{display:grid;gap:12px}
+    .project{display:flex;gap:12px;align-items:flex-start}
+    .thumb{width:130px;height:86px;border-radius:8px;background:#062034;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px}
+    .proj-meta{flex:1}
+    .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .badge{background:var(--glass);padding:6px 8px;border-radius:999px;font-size:12px;color:var(--muted)}
+
+    /* skills */
+    .skills{display:flex;flex-direction:column;gap:10px}
+    .skill{display:flex;justify-content:space-between;align-items:center}
+    .bar{flex:1;height:9px;background:rgba(255,255,255,0.04);border-radius:999px;margin-left:12px;overflow:hidden}
+    .fill{height:100%;background:linear-gradient(90deg,var(--accent),#7c3aed)}
+
+    /* contact form */
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    button[type=submit]{align-self:flex-start}
+
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      .profile{flex-direction:row;align-items:center;text-align:left}
+      .avatar{width:88px;height:88px;font-size:28px}
+      nav{display:none}
+    }
+
+    /* small helpers */
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">L</div>
+        <div>
+          <div style="font-weight:700">Lithicia</div>
+          <div class="muted small">Étudiante — BTS SIO (SISR)</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#veille">Veille</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card">
+        <h1>Bonjour — je suis <strong>Lithicia</strong></h1>
+        <p class="lead">Étudiante en <strong>BTS SIO option SISR</strong>. Je configure, administre et sécurise des environnements systèmes et réseaux. Ici tu trouveras mes TP, projets pratiques, scripts et mon CV.</p>
+        <div class="actions">
+          <a href="#projets" class="btn btn-ghost">Voir mes projets</a>
+          <a href="/CV-Lithicia.pdf" class="btn btn-primary">Télécharger CV (PDF)</a>
+        </div>
+
+        <div style="margin-top:14px">
+          <h3 style="margin:0 0 8px 0">Présentation rapide</h3>
+          <ul class="muted small" style="margin:0;padding-left:18px">
+            <li>Administration Windows Server & Active Directory</li>
+            <li>Administration Linux (Debian/Ubuntu)</li>
+            <li>Virtualisation (VMware, VirtualBox) & sauvegardes</li>
+            <li>Réseau : VLAN, DHCP, DNS, pare-feu, VPN</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="card profile">
+        <div class="avatar">L</div>
+        <div class="meta">
+          <div style="font-weight:700">Lithicia — SISR</div>
+          <div class="muted small">Recherche : alternance / stage</div>
+          <div style="margin-top:10px;display:flex;gap:8px;justify-content:center">
+            <a href="#contact" class="btn btn-ghost">Me contacter</a>
+            <a href="#competences" class="btn btn-ghost">Compétences</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- MAIN GRID -->
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <h2 style="margin:0">Projets & TP</h2>
+            <div class="muted small">Extraits — personnalise avec tes captures</div>
+          </div>
+
+          <div id="projets" class="projects">
+            <article class="project">
+              <div class="thumb">VMs</div>
+              <div class="proj-meta">
+                <h3 style="margin:0">Laboratoire : virtualisation & Active Directory</h3>
+                <div class="muted small">Contexte : TP réseau — 2025</div>
+                <p class="small muted">Installation d'un serveur Windows, configuration d'Active Directory, création d'unités organisationnelles, GPO et partage de fichiers. Rôle : administration, tests d'authentification, documentation.</p>
+                <div class="badges">
+                  <span class="badge">Windows Server</span>
+                  <span class="badge">Active Directory</span>
+                  <span class="badge">GPO</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="thumb">pfSense</div>
+              <div class="proj-meta">
+                <h3 style="margin:0">Pare-feu et VPN — pfSense</h3>
+                <div class="muted small">Contexte : SAE sécurité — 2025</div>
+                <p class="small muted">Déploiement d'un pare-feu pfSense, configuration de règles NAT et firewall, mise en place d'un VPN site-to-site et tests de connectivité.</p>
+                <div class="badges"><span class="badge">pfSense</span><span class="badge">VPN</span><span class="badge">NAT</span></div>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="thumb">Script</div>
+              <div class="proj-meta">
+                <h3 style="margin:0">Scripts d'automatisation — Sauvegarde</h3>
+                <div class="muted small">Contexte : TP scripting — 2025</div>
+                <p class="small muted">Écriture de scripts Bash et PowerShell pour automatiser les sauvegardes, rotation et vérification d'intégrité; génération de rapports par mail.</p>
+                <div class="badges"><span class="badge">Bash</span><span class="badge">PowerShell</span><span class="badge">Cron</span></div>
+              </div>
+            </article>
+
+            <!-- Ajoute d'autres projets ici -->
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:12px">
+          <h2 style="margin:0 0 8px 0">Veille & Documentation</h2>
+          <p class="small muted">Rédige ici ta veille technologique : synthèse, sources, conclusion et implications pour les entreprises. Exemple : "Sécurisation des accès distants" (MFA, VPN, monitoring).</p>
+          <div style="margin-top:8px"><a href="#" class="small">Voir la synthèse complète (ajoute ton fichier PDF)</a></div>
+        </section>
+
+      </main>
+
+      <aside>
+        <section class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+            <h3 style="margin:0">Compétences</h3>
+            <div class="muted small">Techniques</div>
+          </div>
+          <div id="competences" class="skills">
+            <div class="skill"><div>Windows Server</div><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+            <div class="skill"><div>Linux (Debian/Ubuntu)</div><div class="bar"><div class="fill" style="width:72%"></div></div></div>
+            <div class="skill"><div>Réseau (VLAN/DHCP/DNS)</div><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+            <div class="skill"><div>Virtualisation</div><div class="bar"><div class="fill" style="width:68%"></div></div></div>
+            <div class="skill"><div>Scripting (Bash/PowerShell)</div><div class="bar"><div class="fill" style="width:60%"></div></div></div>
+          </div>
+
+          <hr style="margin:12px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+          <h4 style="margin:0 0 8px 0">Outils & Logiciels</h4>
+          <div class="badges">
+            <span class="badge">VMware</span>
+            <span class="badge">VirtualBox</span>
+            <span class="badge">Cisco Packet Tracer</span>
+            <span class="badge">Wireshark</span>
+            <span class="badge">GLPI</span>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:12px">
+          <h3 style="margin:0 0 8px 0">Contact</h3>
+          <p class="small muted">Email : <a href="mailto:lithicia@example.com">lithicia@example.com</a></p>
+          <p class="small muted">LinkedIn : <a href="#">linkedin.com/in/lithicia</a></p>
+          <p class="small muted">GitHub : <a href="#">github.com/tonpseudo</a></p>
+
+          <form id="contactForm" onsubmit="event.preventDefault(); alert('Formulaire de démonstration — configure un endpoint ou un mailto pour envoyer le message.');">
+            <input type="text" placeholder="Nom" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="4" placeholder="Message" required></textarea>
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+          </form>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="muted">© 2025 Lithicia — BTS SIO SISR</div>
+      <div class="muted small">Prêt à publier sur Netlify. Pour ça, glisse le dossier contenant ce fichier (et les assets) dans la zone "Drag and drop" de Netlify.</div>
+    </footer>
+  </div>
+
+  <script>
+    // small smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const t=document.querySelector(a.getAttribute('href'));
+        if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth', block:'start'}); }
+      })
+    });
+  </script>
+</body>
+</html>
